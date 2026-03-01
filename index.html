@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Todo</title>
+  <meta name="description" content="A new experiment: Simple Todo">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Simple Todo</h1>
+      <p class="subtitle">Stay on top of what matters</p>
+    </header>
+
+    <main>
+      <form class="add-form" id="addForm">
+        <input
+          type="text"
+          id="taskInput"
+          class="task-input"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          maxlength="200"
+        />
+        <button type="submit" class="add-btn">Add</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <ul class="task-list" id="taskList">
+        <!-- tasks rendered by JS -->
+      </ul>
+
+      <div class="list-footer" id="listFooter">
+        <span class="count" id="itemCount">0 items left</span>
+        <button class="clear-btn" id="clearCompleted">Clear completed</button>
+      </div>
+
+      <p class="empty-state" id="emptyState">No tasks yet. Add one above!</p>
+    </main>
+
+    <footer>
+      <p>Built with lumipad ✈️ &middot; Deployed on <a href="https://netlify.com" target="_blank">Netlify</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
